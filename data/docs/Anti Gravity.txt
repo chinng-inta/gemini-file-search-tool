@@ -1,6 +1,6 @@
 ---
 doc_type: Anti Gravity
-crawled_at: 2026/11/22 12:57:13
+crawled_at: 2026/11/29 13:22:13
 first_url: https://antigravity.google/docs/home
 ---
 

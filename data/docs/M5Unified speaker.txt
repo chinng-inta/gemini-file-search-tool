@@ -1,6 +1,6 @@
 ---
 doc_type: M5Unified speaker
-crawled_at: 2026/11/22 12:36:32
+crawled_at: 2026/11/29 13:02:12
 first_url: https://docs.m5stack.com/ja/arduino/m5unified/speaker_class/
 ---
 
@@ -2175,10 +2175,6 @@ Unit
 
 ##### 
 
-[ Unit INA226-1A/10A ](/en/arduino/projects/unit/unit_ina226_1a_10a)
-
-##### 
-
 [ Unit Reflective IR ](/en/arduino/projects/unit/unit_reflective_ir)
 
 ##### 
@@ -2200,6 +2196,14 @@ Unit
 ##### 
 
 [ Unit DLight ](/en/arduino/projects/unit/unit_dlight)
+
+##### 
+
+[ Unit Earth ](/en/arduino/projects/unit/unit_earth)
+
+##### 
+
+[ Unit Watering ](/en/arduino/projects/unit/unit_watering)
 
 ##### 
 
@@ -2319,7 +2323,15 @@ Unit
 
 ##### 
 
+[ Unit INA226-1A/10A ](/en/arduino/projects/unit/unit_ina226_1a_10a)
+
+##### 
+
 [ Unit AIN4-20mA ](/en/arduino/projects/unit/unit_ain4_20ma)
+
+##### 
+
+[ Unit ADC ](/en/arduino/projects/unit/unit_adc)
 
 ##### 
 
@@ -2360,6 +2372,10 @@ Module
 ##### 
 
 [ Module ASR ](/en/arduino/projects/module/module_asr)
+
+##### 
+
+[ Module Air Quality ](/en/arduino/projects/module/module_air_quality)
 
 ##### 
 
@@ -2569,6 +2585,10 @@ Hat
 
 [ Hat ToF ](/en/arduino/projects/hat/hat_tof)
 
+##### 
+
+[ Hat ADC ](/en/arduino/projects/hat/hat_adc)
+
 #### 
 
 Base 
@@ -2639,7 +2659,23 @@ Chain
 
 ##### 
 
+[ Chain MIC ](/en/arduino/projects/chain/chain_mic)
+
+##### 
+
+[ Chain Switch ](/en/arduino/projects/chain/chain_switch)
+
+##### 
+
 [ Chain ENV ](/en/arduino/projects/chain/chain_env)
+
+##### 
+
+[ Chain IMU ](/en/arduino/projects/chain/chain_imu)
+
+##### 
+
+[ Chain DLight ](/en/arduino/projects/chain/chain_dlight)
 
 #### 
 
@@ -2800,9 +2836,9 @@ Search
 
 
 
-cpp ` struct speaker_config_t { /// i2s_data_out (for spk) int pin_data_out = I2S_PIN_NO_CHANGE; /// i2s_bck int pin_bck = I2S_PIN_NO_CHANGE; /// i2s_ws (lrck) int pin_ws = I2S_PIN_NO_CHANGE; /// output sampling rate (Hz) uint32_t sample_rate = 48000; /// use stereo output bool stereo = false; /// use single gpio buzzer, ( need only pin_data_out ) bool buzzer = false; /// use DAC speaker, ( need only pin_data_out ) ( for ESP32, only GPIO_NUM_25 or GPIO_NUM_26 ) /// ※ for ESP32, need `i2s_port = I2S_NUM_0`. ( DAC+I2S_NUM_1 is not available ) bool use_dac = false; /// Zero level reference value when using DAC ( 0=Dynamic change ) uint8_t dac_zero_level = 0; /// multiplier for output value uint8_t magnification = 16; /// for I2S dma_buf_len (max 1024) size_t dma_buf_len = 256; /// for I2S dma_buf_count size_t dma_buf_count = 8; /// background task priority uint8_t task_priority = 2; /// background task pinned core uint8_t task_pinned_core = ~0; /// I2S port i2s_port_t i2s_port = i2s_port_t::I2S_NUM_0; };`
+cpp ` struct speaker_config_t { /// i2s_data_out (for spk) int pin_data_out = I2S_PIN_NO_CHANGE; /// i2s_bck int pin_bck = I2S_PIN_NO_CHANGE; /// i2s_mclk int pin_mck = I2S_PIN_NO_CHANGE; /// i2s_ws (lrck) int pin_ws = I2S_PIN_NO_CHANGE; /// output sampling rate (Hz) uint32_t sample_rate = 48000; /// use stereo output bool stereo = false; /// use single gpio buzzer, ( need only pin_data_out ) bool buzzer = false; /// use DAC speaker, ( need only pin_data_out ) ( for ESP32, only GPIO_NUM_25 or GPIO_NUM_26 ) /// ※ for ESP32, need `i2s_port = I2S_NUM_0`. ( DAC+I2S_NUM_1 is not available ) bool use_dac = false; /// Zero level reference value when using DAC ( 0=Dynamic change ) uint8_t dac_zero_level = 0; /// multiplier for output value uint8_t magnification = 16; /// for I2S dma_buf_len (max 1024) size_t dma_buf_len = 256; /// for I2S dma_buf_count size_t dma_buf_count = 8; /// background task priority uint8_t task_priority = 2; /// background task pinned core uint8_t task_pinned_core = ~0; /// I2S port i2s_port_t i2s_port = i2s_port_t::I2S_NUM_0; };`
 
-1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34
     
     
       struct speaker_config_t
@@ -2811,6 +2847,8 @@ cpp ` struct speaker_config_t { /// i2s_data_out (for spk) int pin_data_out = I2
         int pin_data_out = I2S_PIN_NO_CHANGE;
         /// i2s_bck
         int pin_bck = I2S_PIN_NO_CHANGE;
+        /// i2s_mclk
+        int pin_mck = I2S_PIN_NO_CHANGE;
         /// i2s_ws (lrck)
         int pin_ws = I2S_PIN_NO_CHANGE;
         /// output sampling rate (Hz)
@@ -2837,6 +2875,8 @@ cpp ` struct speaker_config_t { /// i2s_data_out (for spk) int pin_data_out = I2
         /// I2S port
         i2s_port_t i2s_port = i2s_port_t::I2S_NUM_0;
       };
+
+pin_mck は I2S マスタークロック (MCLK) のピンを設定します。音声デバイスが MCLK を必要とする場合のみ設定し、不要な場合は I2S_PIN_NO_CHANGE のままにしてください。GPIO は製品のピンマップを参照してください。
 
 **Syntax:**
     

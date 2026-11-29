@@ -1,6 +1,6 @@
 ---
 doc_type: M5Unified Power
-crawled_at: 2026/11/22 12:36:25
+crawled_at: 2026/11/29 13:02:05
 first_url: https://docs.m5stack.com/ja/arduino/m5unified/power_class/
 ---
 
@@ -2175,10 +2175,6 @@ Unit
 
 ##### 
 
-[ Unit INA226-1A/10A ](/en/arduino/projects/unit/unit_ina226_1a_10a)
-
-##### 
-
 [ Unit Reflective IR ](/en/arduino/projects/unit/unit_reflective_ir)
 
 ##### 
@@ -2200,6 +2196,14 @@ Unit
 ##### 
 
 [ Unit DLight ](/en/arduino/projects/unit/unit_dlight)
+
+##### 
+
+[ Unit Earth ](/en/arduino/projects/unit/unit_earth)
+
+##### 
+
+[ Unit Watering ](/en/arduino/projects/unit/unit_watering)
 
 ##### 
 
@@ -2319,7 +2323,15 @@ Unit
 
 ##### 
 
+[ Unit INA226-1A/10A ](/en/arduino/projects/unit/unit_ina226_1a_10a)
+
+##### 
+
 [ Unit AIN4-20mA ](/en/arduino/projects/unit/unit_ain4_20ma)
+
+##### 
+
+[ Unit ADC ](/en/arduino/projects/unit/unit_adc)
 
 ##### 
 
@@ -2360,6 +2372,10 @@ Module
 ##### 
 
 [ Module ASR ](/en/arduino/projects/module/module_asr)
+
+##### 
+
+[ Module Air Quality ](/en/arduino/projects/module/module_air_quality)
 
 ##### 
 
@@ -2569,6 +2585,10 @@ Hat
 
 [ Hat ToF ](/en/arduino/projects/hat/hat_tof)
 
+##### 
+
+[ Hat ADC ](/en/arduino/projects/hat/hat_adc)
+
 #### 
 
 Base 
@@ -2639,7 +2659,23 @@ Chain
 
 ##### 
 
+[ Chain MIC ](/en/arduino/projects/chain/chain_mic)
+
+##### 
+
+[ Chain Switch ](/en/arduino/projects/chain/chain_switch)
+
+##### 
+
 [ Chain ENV ](/en/arduino/projects/chain/chain_env)
+
+##### 
+
+[ Chain IMU ](/en/arduino/projects/chain/chain_imu)
+
+##### 
+
+[ Chain DLight ](/en/arduino/projects/chain/chain_dlight)
 
 #### 
 
@@ -2770,6 +2806,7 @@ Search
     * setBatteryCharge
     * setChargeCurrent
     * setChargeVoltage
+    * getChargeState
     * isCharging
     * getBatteryVoltage
     * getBatteryCurrent
@@ -3170,121 +3207,182 @@ cpp `/// Get the remaining battery power. /// @return 0-100 level std::int32_t g
 
 ## setBatteryCharge
 
-**Syntax:**
+以下の充電制御・状態取得 API は M5Unified 0.3.0 に準拠しています。旧バージョンでは異なる場合があります。
+
+**構文:**
     
     
-    void setBatteryCharge(bool enable);
+    bool setBatteryCharge(bool enable);
 
-`void setBatteryCharge(bool enable);`
+`bool setBatteryCharge(bool enable);`
 
-**Description:**
+**説明:**
 
-  * Set the battery charging enable.
+  * バッテリー充電を有効または無効にします。
 
 
 
-****Parameters:****
+**引数:**
 
   * bool enable:
-    * true: Enable battery charging.
-    * false: Disable battery charging.
+    * true: 充電を有効にします。
+    * false: 充電を無効にします。
 
 
 
-**Return:**
+**戻り値:**
 
-  * null
+  * bool:
+    * true: 設定処理の成功を確認できました。
+    * false: 設定の成功を確認できませんでした。制御機能が非対応、または通信失敗などの可能性があります。設定が反映されているかどうかは保証されません。
 
 
 
 ## setChargeCurrent
 
-Note on setCharge 
-
-APIs related to setting charging voltage and current are only supported on some devices with integrated PMIC.
-
-**Syntax:**
+**構文:**
     
     
-    void setChargeCurrent(std::uint16_t max_mA);
+    bool setChargeCurrent(std::uint16_t max_mA, std::uint16_t* applied_mA = nullptr);
 
-`void setChargeCurrent(std::uint16_t max_mA);`
+`bool setChargeCurrent(std::uint16_t max_mA, std::uint16_t* applied_mA = nullptr);`
 
-**Description:**
+**説明:**
 
-  * Set the battery charging current.
-
-
-
-****Parameters:****
-
-  * uint16_t max_mA:
-    * Maximum charging current in milliamperes.
+  * バッテリーの充電電流の段階を設定します。
 
 
 
-**Return:**
+**引数:**
 
-  * null
+  * std::uint16_t max_mA:
+    * 要求する充電電流。単位は mA です。
+  * std::uint16_t* applied_mA:
+    * 実際に設定した電流の段階を mA 単位で受け取る省略可能な出力引数です。実測値ではありません。既定値は nullptr で、false が返された場合は出力先の値を変更しません。
 
 
+
+**戻り値:**
+
+  * bool:
+    * true: 設定処理の成功を確認できました。
+    * false: 設定の成功を確認できませんでした。制御機能が非対応、または通信失敗などの可能性があります。設定が反映されているかどうかは保証されません。
+
+
+
+充電制御機能と設定可能な段階はハードウェアによって異なります。通常は要求値以下の最大の段階を選択し、最低値未満の場合は最低値に切り上げます。一部の機種は固定の選択規則を使用するため、実際の設定は出力引数で確認してください。setChargeCurrent(0) では充電は停止しません。停止には setBatteryCharge(false) を使用してください。
 
 ## setChargeVoltage
 
-**Syntax:**
+**構文:**
     
     
-    void setChargeVoltage(std::uint16_t max_mV);
+    bool setChargeVoltage(std::uint16_t max_mV, std::uint16_t* applied_mV = nullptr);
 
-`void setChargeVoltage(std::uint16_t max_mV);`
+`bool setChargeVoltage(std::uint16_t max_mV, std::uint16_t* applied_mV = nullptr);`
 
-**Description:**
+**説明:**
 
-  * Set the battery charging voltage.
-
-
-
-****Parameters:****
-
-  * uint16_t max_mV:
-    * Maximum charging voltage in millivolts.
+  * バッテリーの充電電圧の段階を設定します。
 
 
 
-**Return:**
+**引数:**
+
+  * std::uint16_t max_mV:
+    * 要求する充電電圧。単位は mV です。
+  * std::uint16_t* applied_mV:
+    * 実際に設定した公称電圧の段階を mV 単位で受け取る省略可能な出力引数です。実測値ではありません。既定値は nullptr で、false が返された場合は出力先の値を変更しません。
+
+
+
+**戻り値:**
+
+  * bool:
+    * true: 設定処理の成功を確認できました。
+    * false: 設定の成功を確認できませんでした。制御機能が非対応、または通信失敗などの可能性があります。設定が反映されているかどうかは保証されません。
+
+
+
+## getChargeState
+
+**構文:**
+    
+    
+    charge_state_t getChargeState(void);
+
+`charge_state_t getChargeState(void);`
+
+**説明:**
+
+  * バッテリーの充電状態を取得します。報告できる状態はハードウェアによって異なります。
+
+
+
+**引数:**
 
   * null
+
+
+
+**戻り値:**
+
+  * m5::charge_state_t:
+    * not_initialized (-3): M5.begin() が完了していません。
+    * io_error (-2): 状態の読み取りに失敗しました。
+    * undetermined (-1): 信号は読み取れましたが状態を確定できません。
+    * unsupported (0): 充電状態の検出に対応していません。
+    * charging (1): 充電中です。
+    * not_charging (2): 充電していません。詳細は不明です。
+    * full (3): 充電が完了しています。
+    * disabled (4): 充電が無効になっています。
+    * discharging (5): バッテリーが放電中です。
+    * idle (6): バッテリーへの充放電電流がありません。
 
 
 
 ## isCharging
 
-**Syntax:**
+**構文:**
     
     
-    is_charging_t isCharging(void);
+    bool isCharging(void);
 
-`is_charging_t isCharging(void);`
+`bool isCharging(void);`
 
-**Description:**
+**説明:**
 
-  * Determine if currently charging.
+  * デバイスが充電中と報告しているか確認します。
 
 
 
-****Parameters:****
+**引数:**
 
   * null
 
 
 
-**Return:**
+**戻り値:**
 
   * bool:
-    * true: Charging.
-    * false: Not charging.
+    * true: デバイスが充電中と報告しています。
+    * false: 充電中とは報告されていません。未初期化、検出非対応、状態不確定、読み取り失敗の場合も含みます。区別するには getChargeState() を使用してください。
 
 
+
+**使用例:**
+    
+    
+    auto state = M5.Power.getChargeState();
+    if (m5::charge_states_any_charging.contains(state)) {
+        Serial.println("Charging");
+    } else if (m5::charge_states_any_not_charging.contains(state)) {
+        Serial.println("Not charging");
+    } else {
+        Serial.println("Charge state unavailable");
+    }
+
+`auto state = M5.Power.getChargeState(); if (m5::charge_states_any_charging.contains(state)) { Serial.println("Charging"); } else if (m5::charge_states_any_not_charging.contains(state)) { Serial.println("Not charging"); } else { Serial.println("Charge state unavailable"); }`
 
 ## getBatteryVoltage
 
