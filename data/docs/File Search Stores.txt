@@ -1,6 +1,6 @@
 ---
 doc_type: File Search Stores
-crawled_at: 2026/11/29 13:02:22
+crawled_at: 2026/12/06 13:22:36
 first_url: https://ai.google.dev/api/file-search/file-search-stores
 ---
 

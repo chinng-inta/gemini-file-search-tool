@@ -1,6 +1,6 @@
 ---
 doc_type: Arduino Servo
-crawled_at: 2026/11/29 13:01:47
+crawled_at: 2026/12/06 13:22:01
 first_url: https://docs.arduino.cc/libraries/servo/
 ---
 

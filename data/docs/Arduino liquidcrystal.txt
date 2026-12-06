@@ -1,6 +1,6 @@
 ---
 doc_type: Arduino liquidcrystal
-crawled_at: 2026/11/29 13:01:45
+crawled_at: 2026/12/06 13:21:58
 first_url: https://docs.arduino.cc/libraries/liquidcrystal/
 ---
 

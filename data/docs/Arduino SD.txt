@@ -1,6 +1,6 @@
 ---
 doc_type: Arduino SD
-crawled_at: 2026/11/29 13:01:51
+crawled_at: 2026/12/06 13:22:04
 first_url: https://docs.arduino.cc/libraries/sd/
 ---
 

@@ -1,6 +1,6 @@
 ---
 doc_type: Arduino Hardware
-crawled_at: 2026/11/29 13:00:10
+crawled_at: 2026/12/06 13:20:16
 first_url: https://docs.arduino.cc/hardware/
 ---
 
@@ -74,117 +74,9 @@ Arduino UNO Q bridges high-performance computing with real-time control. Get pow
 
 [Project Hub](https://projecthub.arduino.cc/)[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/)
 
-[Product Compliance](/certifications/)[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
+[Product Compliance](/certifications/)[Product Index](/product-index/)
 
-Back to top
-
-© 2026 Arduino
-
-[Trademarks & Copyrights](https://arduino.cc/en/trademark)
-
-[Whistleblowing](https://secure.ethicspoint.com/domain/media/en/gui/33575/)
-
-[Digital Services Act](https://arduino.cc/en/digital-services-act)
-
-[Terms of Service](https://arduino.cc/en/terms-conditions)
-
-[Privacy Policy](https://arduino.cc/en/privacy-policy)
-
-[Security](https://arduino.cc/en/security)
-
-Cookie Settings
-
-================================================================================
-
-# Page: https://docs.arduino.cc/hardware/usb-c-power-supply-65w
-
-[](https://arduino.cc "Go to arduino.cc")[](https://docs.arduino.cc)
-
-/
-
-Theme
-
-[Go Back](/hardware/)
-
-USB-C Power Supply (65W)
-
-##### VENTUNO
-
-##### MKR Family
-
-##### UNO Family
-
-##### Nano Family
-
-##### Portenta Family
-
-##### Pro Solutions and Kits
-
-##### Nicla Family
-
-##### Opta
-
-##### Education
-
-##### Kits
-
-##### Mega
-
-##### Modulino
-
-##### Classic
-
-##### Accessories
-
-###### Accessories
-
-[Bughopper](/hardware/bughopper)[USB-C Cable (24-pin)](/hardware/usb-c-cable-24-pin)[USB-C Hub (8 in 1)](/hardware/usb-c-hub-8-in-1)[USB-C Power Supply (45W)](/hardware/usb-c-power-supply-45w)[USB-C Power Supply (65W)](/hardware/usb-c-power-supply-65w)[USB Camera](/hardware/usb-camera)
-
-[Home / ](/)[Hardware / ](/hardware/)[USB-C Power Supply (65W) ](/hardware/usb-c-power-supply-65w)
-
-# USB-C Power Supply (65W)
-
-The Arduino® USB-C Power Supply (65W) is a compact wall adapter for USB-C devices that support USB Power Delivery (PD). Recommended as the power source for the Arduino® VENTUNO™ Q, it features a foldable plug for easy transport and interchangeable EU and UK plugs. A USB-C to jack adapter (20 VDC X 3A) is also included for devices with a DC barrel jack input.
-
-[Buy now](https://store.arduino.cc/products/usb-c-power-supply-65w)
-
-## Downloadable resources
-
-[Datasheet](/resources/datasheets/TPX00256-datasheet.pdf)
-
-Features
-
-Tech Specs
-
-Compatibility
-
-Suggested Libraries
-
-The Arduino® USB-C Power Supply (65W) delivers up to 65 W to USB-C devices through the USB Power Delivery (PD) protocol, across five voltage profiles (5, 9, 12, 15, and 20 VDC), automatically negotiating the optimal output for the connected device. It is the recommended power source for the Arduino® VENTUNO™ Q board, and features a foldable plug with interchangeable EU and UK options.
-
-Power Output
-
-Five voltage profiles: 5, 9, 12, 15, and 20 VDC, with a maximum output of 65 W.
-
-USB Power Delivery 3.0
-
-USB PD 3.0 support for automatic voltage and current negotiation.
-
-Regional Plugs
-
-Integrated foldable US plug, plus interchangeable EU and UK plugs that swap without tools.
-
-Safety Protection
-
-Over-current, short-circuit, and over-voltage protection with automatic recovery.
-
-#### Connect and Contribute
-
-[Project Hub](https://projecthub.arduino.cc/?value=USB-C Power Supply \(65W\))[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/)
-
-[Product Compliance](/certifications/)[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
-
-#### Was this article helpful?
+[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
 
 Back to top
 
@@ -320,699 +212,9 @@ Rated for operation from -20 °C to +85 °C, with bus termination resistors for 
 
 [Project Hub](https://projecthub.arduino.cc/?value=Nano XL Link)[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/c/official-hardware/nano-family/87)
 
-[Product Compliance](/certifications/)[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
+[Product Compliance](/certifications/)[Product Index](/product-index/)
 
-#### Was this article helpful?
-
-Back to top
-
-© 2026 Arduino
-
-[Trademarks & Copyrights](https://arduino.cc/en/trademark)
-
-[Whistleblowing](https://secure.ethicspoint.com/domain/media/en/gui/33575/)
-
-[Digital Services Act](https://arduino.cc/en/digital-services-act)
-
-[Terms of Service](https://arduino.cc/en/terms-conditions)
-
-[Privacy Policy](https://arduino.cc/en/privacy-policy)
-
-[Security](https://arduino.cc/en/security)
-
-Cookie Settings
-
-================================================================================
-
-# Page: https://docs.arduino.cc/hardware/uno-breakout-carrier
-
-[](https://arduino.cc "Go to arduino.cc")[](https://docs.arduino.cc)
-
-/
-
-Theme
-
-[Go Back](/hardware/)
-
-UNO Breakout Carrier
-
-##### VENTUNO
-
-##### MKR Family
-
-##### UNO Family
-
-###### Boards
-
-[UNO Mini Limited Edition](/hardware/uno-mini-limited-edition)[UNO Q](/hardware/uno-q)[UNO R4 Minima](/hardware/uno-r4-minima)[UNO R4 WiFi](/hardware/uno-r4-wifi)[UNO R3](/hardware/uno-rev3)[UNO R3 SMD](/hardware/uno-rev3-smd)[UNO WiFi Rev2](/hardware/uno-wifi-rev2)
-
-###### Carriers
-
-[UNO Breakout Carrier](/hardware/uno-breakout-carrier)[UNO Media Carrier](/hardware/uno-media-carrier)
-
-###### Shields
-
-[4 Relays Shield](/hardware/4-relays-shield)[9 Axis Motion Shield](/hardware/9-axis-motion-shield)[Ethernet Shield Rev2](/hardware/ethernet-shield-rev2)[Motor Shield Rev3](/hardware/motor-shield-rev3)[UNO SPE Shield](/hardware/spe-shield)
-
-##### Nano Family
-
-##### Portenta Family
-
-##### Pro Solutions and Kits
-
-##### Nicla Family
-
-##### Opta
-
-##### Education
-
-##### Kits
-
-##### Mega
-
-##### Modulino
-
-##### Classic
-
-##### Accessories
-
-[Home / ](/)[Hardware / ](/hardware/)[UNO Breakout Carrier ](/hardware/uno-breakout-carrier)
-
-# UNO Breakout Carrier
-
-The Arduino UNO Breakout Carrier is designed to give developers complete, direct access to relevant signal available on the UNO Q’s JMEDIA and JMISC high-speed connectors.
-
-[Datasheet](https://docs.arduino.cc/resources/datasheets/ASX00085-datasheet.pdf)
-
-Pinout
-
-[Buy now](https://store.arduino.cc/products/uno-breakout-carrier)
-
-## Downloadable resources
-
-[Pinout (PDF)](/resources/pinouts/ASX00085-full-pinout.pdf)[Datasheet](/resources/datasheets/ASX00085-datasheet.pdf)[Schematics](/resources/schematics/ASX00085-schematics.pdf)[CAD Files](/static/77244a80f57dcd43254f4c2c978efcf1/ASX00085-cad-files.zip)[STEP Files](/resources/models/ASX00085-step.zip)
-
-Features
-
-Tutorials (1)
-
-Tech Specs
-
-Compatibility
-
-Suggested Libraries
-
-The **UNO Breakout Carrier** expands the capabilities of the Arduino UNO Q by providing complete, direct access to relevant signal available on the JMEDIA and JMISC high-speed connectors. Ideal for advanced prototyping, testing, and integration work, the UNO Breakout Carrier safely exposes audio, I2C, SPI, UART, PWM, power rails, and control signals to standard headers. It eliminates the need for complex adapters or soldering, making it the ultimate tool for accelerating hardware validation and simplifying troubleshooting.
-
-Standard 2.54 mm Male Headers
-
-Connect the UNO Q to custom circuits, measurement equipment, or third-party modules effortlessly. The clearly labeled dual 2x20 header rows allow for fast, reliable wiring without the need for complex adapters or soldering.
-
-Direct High-Speed Signal Access
-
-Unlocks the full potential of the UNO Q's advanced interfaces by safely routing Audio, I2C, SPI, UART, PWM, PSSI, and GPIO signals directly to your custom peripherals and interface boards. 
-
-Advanced Audio Prototyping
-
-Fully exposes crucial multimedia interfaces—including HP OUT, LINE OUT, MIC IN, and EAR OUT—making it the perfect platform for developing, integrating, and testing smart audio and complex multimedia systems.
-
-Simplified Hardware Debugging
-
-Designed for R&D and test engineers, the accessible layout allows for quick attachment of oscilloscopes and logic analyzers. It enables rapid signal integrity testing and compliance validation across all critical communication buses.
-
-#### Connect and Contribute
-
-[Project Hub](https://projecthub.arduino.cc/?value=UNO Breakout Carrier)[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/c/official-hardware/uno-family/uno-breakout-carrier/228)
-
-[Product Compliance](/certifications/)[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
-
-#### Was this article helpful?
-
-Back to top
-
-© 2026 Arduino
-
-[Trademarks & Copyrights](https://arduino.cc/en/trademark)
-
-[Whistleblowing](https://secure.ethicspoint.com/domain/media/en/gui/33575/)
-
-[Digital Services Act](https://arduino.cc/en/digital-services-act)
-
-[Terms of Service](https://arduino.cc/en/terms-conditions)
-
-[Privacy Policy](https://arduino.cc/en/privacy-policy)
-
-[Security](https://arduino.cc/en/security)
-
-Cookie Settings
-
-================================================================================
-
-# Page: https://docs.arduino.cc/hardware/usb-c-hub-8-in-1
-
-[](https://arduino.cc "Go to arduino.cc")[](https://docs.arduino.cc)
-
-/
-
-Theme
-
-[Go Back](/hardware/)
-
-USB-C Hub (8 in 1)
-
-##### VENTUNO
-
-##### MKR Family
-
-##### UNO Family
-
-##### Nano Family
-
-##### Portenta Family
-
-##### Pro Solutions and Kits
-
-##### Nicla Family
-
-##### Opta
-
-##### Education
-
-##### Kits
-
-##### Mega
-
-##### Modulino
-
-##### Classic
-
-##### Accessories
-
-###### Accessories
-
-[Bughopper](/hardware/bughopper)[USB-C Cable (24-pin)](/hardware/usb-c-cable-24-pin)[USB-C Hub (8 in 1)](/hardware/usb-c-hub-8-in-1)[USB-C Power Supply (45W)](/hardware/usb-c-power-supply-45w)[USB-C Power Supply (65W)](/hardware/usb-c-power-supply-65w)[USB Camera](/hardware/usb-camera)
-
-[Home / ](/)[Hardware / ](/hardware/)[USB-C Hub (8 in 1) ](/hardware/usb-c-hub-8-in-1)
-
-# USB-C Hub (8 in 1)
-
-The Arduino® USB-C Hub (8 in 1) is a compact multiport adapter that expands a single USB-C port into eight functional interfaces, including power delivery, USB data ports, HDMI video output, Ethernet connectivity, and SD/TF card readers. With its plug-and-play design and broad OS compatibility, it provides I/O expansion for USB-C devices in development, prototyping, and deployment scenarios.
-
-[Buy now](https://store.arduino.cc/products/usb-c-hub)
-
-## Downloadable resources
-
-[Datasheet](/resources/datasheets/TPX00241-datasheet.pdf)
-
-Features
-
-Tech Specs
-
-Suggested Libraries
-
-The **Arduino® USB-C Hub (8 in 1)** expands a single USB-C port into eight functional interfaces. The compact hub provides power delivery, USB data ports, HDMI video output, Ethernet connectivity, and card readers.
-
-Eight Ports
-
-USB-C PD (65 W), USB-C Data, USB-A 3.0 (5 Gbps), USB-A 2.0, HDMI (4K @ 30 Hz), RJ45 Ethernet (100 Mbps), SD card reader, and TF card reader.
-
-Video Output
-
-HDMI output supports up to 4K resolution (3840 × 2160) at 30 Hz with audio pass-through.
-
-Power Delivery
-
-USB-C PD port supports up to 65 W power delivery with pass-through to connected devices.
-
-Network Connectivity
-
-RJ45 Ethernet port for wired network connection (10/100 Mbps).
-
-Card Readers
-
-SD and TF (microSD) card readers support UHS-I and UHS-II formats. Both readers can be used simultaneously.
-
-#### Connect and Contribute
-
-[Project Hub](https://projecthub.arduino.cc/?value=USB-C Hub \(8 in 1\))[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/)
-
-[Product Compliance](/certifications/)[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
-
-#### Was this article helpful?
-
-Back to top
-
-© 2026 Arduino
-
-[Trademarks & Copyrights](https://arduino.cc/en/trademark)
-
-[Whistleblowing](https://secure.ethicspoint.com/domain/media/en/gui/33575/)
-
-[Digital Services Act](https://arduino.cc/en/digital-services-act)
-
-[Terms of Service](https://arduino.cc/en/terms-conditions)
-
-[Privacy Policy](https://arduino.cc/en/privacy-policy)
-
-[Security](https://arduino.cc/en/security)
-
-Cookie Settings
-
-================================================================================
-
-# Page: https://docs.arduino.cc/hardware/nano-xl-connector-carrier
-
-[](https://arduino.cc "Go to arduino.cc")[](https://docs.arduino.cc)
-
-/
-
-Theme
-
-[Go Back](/hardware/)
-
-Nano XL Link Connector Carrier
-
-##### VENTUNO
-
-##### MKR Family
-
-##### UNO Family
-
-##### Nano Family
-
-###### Boards
-
-[Nano](/hardware/nano)[Nano 33 BLE](/hardware/nano-33-ble)[Nano 33 BLE Rev2](/hardware/nano-33-ble-rev2)[Nano 33 BLE Sense](/hardware/nano-33-ble-sense)[Nano 33 BLE Sense Rev2](/hardware/nano-33-ble-sense-rev2)[Nano 33 IoT](/hardware/nano-33-iot)[Nano ESP32](/hardware/nano-esp32)[Nano Every](/hardware/nano-every)[Nano Matter](/hardware/nano-matter)[Nano R4](/hardware/nano-r4)[Nano RP2040 Connect](/hardware/nano-rp2040-connect)[Nano XL Link](/hardware/nano-xl-link)
-
-###### Carriers
-
-[Nano Connector Carrier](/hardware/nano-connector-carrier)[Nano Motor Carrier](/hardware/nano-motor-carrier)[Nano Screw Terminal Adapter](/hardware/nano-screw-terminal-adapter)[Nano XL Link Connector Carrier](/hardware/nano-xl-connector-carrier)
-
-##### Portenta Family
-
-##### Pro Solutions and Kits
-
-##### Nicla Family
-
-##### Opta
-
-##### Education
-
-##### Kits
-
-##### Mega
-
-##### Modulino
-
-##### Classic
-
-##### Accessories
-
-[Home / ](/)[Hardware / ](/hardware/)[Nano XL Link Connector Carrier ](/hardware/nano-xl-connector-carrier)
-
-# Nano XL Link Connector Carrier
-
-The Nano XL Link Connector Carrier brings robust industrial connectivity with CAN bus, RS-485, Ethernet, and more, making the transition from prototyping to industrial deployment easier than ever.
-
-[User Manual](/tutorials/nano-xl-connector-carrier/user-manual/)[Nano XL Link](/hardware/nano-xl-link)
-
-Pinout
-
-[Buy now](https://store.arduino.cc/pages/nano-xl-link)
-
-## Downloadable resources
-
-[Pinout (PDF)](/resources/pinouts/ASX00090-full-pinout.pdf)[Datasheet](/resources/datasheets/ASX00090-datasheet.pdf)[Schematics](/resources/schematics/ASX00090-schematics.pdf)[CAD Files](/static/9937c36e3d0c57e5783f68118daa5fea/ASX00090-cad-files.zip)[STEP Files](/resources/models/ASX00090-step.zip)[Power Tree](/static/9b9cd6c7ac66950b0b923217c79f37f6/ASX00090-power-tree.pdf)[Block Diagram](/static/8cf76f18be88bdd67ccb1600fd8e99c3/ASX00090-block-diagram.pdf)
-
-Features
-
-Tutorials (1)
-
-Tech Specs
-
-Compatibility
-
-Suggested Libraries
-
-This product expands the Nano XL Link development board's capabilities by adding robust industrial connectivity via CAN bus, RS-485, and Ethernet. Serving as both a DIN-rail-mountable solution and a reference design, the Nano XL Link Connector Carrier is the ultimate tool for a seamless transition from rapid prototyping to production-ready deployments.
-
-Industrial Communication Interfaces
-
-Equipped with robust screw terminals for RS-485 and CAN bus connections, ensuring reliable data acquisition and heavy machinery control even in high-vibration industrial environments.
-
-Built-in Ethernet Port
-
-Transform your setup into a wired IoT gateway. The integrated RJ45 Ethernet port facilitates secure, real-time data transmission to local SCADA systems or cloud analytics servers.
-
-Wireless Expansion Support
-
-Features a dedicated 2x4 female header specifically designed to host an ESP8266 (ESP-01) WiFi module, allowing you to easily upgrade your wired infrastructure with wireless communication capabilities.
-
-Plug-and-Play Ecosystem
-
-Accelerate prototyping with the onboard Qwiic I2C connector, enabling frictionless integration with a wide range of external sensors and modules without soldering.
-
-Full Pinout Access & Debugging
-
-Dual 2x20 breakout headers expose all standard and extended host board pins. Additionally, a dedicated 2x5 1.27mm SWD connector provides deep access for low-level programming and advanced debugging.
-
-Industrial Power Input
-
-The dedicated Power IN screw terminal accepts a wide +7-24V input range (VIN) to power the carrier, protected by onboard polarity-reverse and TVS diodes for electrical safety.
-
-#### Connect and Contribute
-
-[Project Hub](https://projecthub.arduino.cc/?value=Nano XL Link Connector Carrier)[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/c/official-hardware/nano-family/87)
-
-[Product Compliance](/certifications/)[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
-
-#### Was this article helpful?
-
-Back to top
-
-© 2026 Arduino
-
-[Trademarks & Copyrights](https://arduino.cc/en/trademark)
-
-[Whistleblowing](https://secure.ethicspoint.com/domain/media/en/gui/33575/)
-
-[Digital Services Act](https://arduino.cc/en/digital-services-act)
-
-[Terms of Service](https://arduino.cc/en/terms-conditions)
-
-[Privacy Policy](https://arduino.cc/en/privacy-policy)
-
-[Security](https://arduino.cc/en/security)
-
-Cookie Settings
-
-================================================================================
-
-# Page: https://docs.arduino.cc/hardware/starter-kit-r4
-
-[](https://arduino.cc "Go to arduino.cc")[](https://docs.arduino.cc)
-
-/
-
-Theme
-
-[Go Back](/hardware/)
-
-Starter Kit R4
-
-##### VENTUNO
-
-##### MKR Family
-
-##### UNO Family
-
-##### Nano Family
-
-##### Portenta Family
-
-##### Pro Solutions and Kits
-
-##### Nicla Family
-
-##### Opta
-
-##### Education
-
-##### Kits
-
-###### Maker
-
-[Matter Discovery Bundle](/hardware/discovery-bundle)[IoT Bundle](/hardware/iot-bundle)[Make Your UNO Kit](/hardware/make-your-uno-kit)[Nesso N1](/hardware/nesso-n1)[Plant Watering Kit](/hardware/plant-watering-kit)[Plug and Make Kit](/hardware/plug-and-make-kit)[Starter Kit R4](/hardware/starter-kit-r4)
-
-##### Mega
-
-##### Modulino
-
-##### Classic
-
-##### Accessories
-
-[Home / ](/)[Hardware / ](/hardware/)[Starter Kit R4 ](/hardware/starter-kit-r4)
-
-# Starter Kit R4
-
-The Arduino® Starter Kit R4 is your hands-on introduction to the world of electronics and programming. This all-in-one kit includes everything you need to get started: a powerful [Arduino UNO R4 WiFi](../../hardware/uno-r4-wifi/), a wide selection of electronic components, and a detailed project book. Follow 13+ easy projects to learn the fundamentals, from making LEDs blink to controlling motors and reading sensors. Once you master the basics, online content will guide you in using the board's advanced features: Wi-Fi®, Bluetooth®, and the 12x8 LED matrix, to build Internet of Things projects.
-
-[Go To Course](https://courses.arduino.cc/starter-kit-r4/)
-
-[Buy now](https://store.arduino.cc/products/starter-kit-r4)
-
-## Downloadable resources
-
-[Datasheet](/resources/datasheets/K000007_R4-datasheet.pdf)
-
-Features
-
-Tech Specs
-
-Compatibility
-
-Suggested Libraries
-
-The Arduino Starter Kit R4 includes everything you need to dive into the world of electronics and IoT. Based on the powerful UNO R4 WiFi, this kit guides you through 14 hands-on projects with a printed book and offers even more online.
-
-Next‑Gen Innovation with UNO R4 WiFi
-
-The kit is built around the powerful Arduino UNO R4 WiFi, featuring a 32-bit microcontroller, Wi-Fi®, Bluetooth®, and a 12x8 LED matrix for dynamic projects.
-
-[Learn More](https://www.arduino.cc/starterkit)
-
-All-In-One Kit
-
-Includes a wide selection of sensors, actuators, and electronic components to build 14 guided projects and countless others.
-
-Master Electronics from the Ground Up
-
-Comes with a detailed, full-color project book that guides you from basic electronics to more complex concepts, making learning hands-on and fun.
-
-Global Learning, Local Language Support
-
-All book content and online projects are available in English, Spanish, Italian, German, and French, accessible and easy to learn for makers worldwide.
-
-Unlock Endless Possibilities Beyond the Book
-
-Access additional projects online and learn how to connect your creations to the Arduino Cloud, bringing your ideas to the digital world.
-
-AI-Powered Guidance for Every Beginner
-
-Built into the Arduino online editor, the AI assistant helps beginners overcome coding challenges with smart suggestions, answers, and inspiration.
-
-Earn Your Official Arduino Certification
-
-Use the exam voucher included in the box to take one attempt at the official Arduino Certification exam online, and validate your new skills with an internationally recognized certificate.
-
-[Certification](https://www.arduino.cc/education/certification/)
-
-#### Connect and Contribute
-
-[Project Hub](https://projecthub.arduino.cc/?value=Starter Kit R4)[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/)
-
-[Product Compliance](/certifications/)[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
-
-#### Was this article helpful?
-
-Back to top
-
-© 2026 Arduino
-
-[Trademarks & Copyrights](https://arduino.cc/en/trademark)
-
-[Whistleblowing](https://secure.ethicspoint.com/domain/media/en/gui/33575/)
-
-[Digital Services Act](https://arduino.cc/en/digital-services-act)
-
-[Terms of Service](https://arduino.cc/en/terms-conditions)
-
-[Privacy Policy](https://arduino.cc/en/privacy-policy)
-
-[Security](https://arduino.cc/en/security)
-
-Cookie Settings
-
-================================================================================
-
-# Page: https://docs.arduino.cc/hardware/uno-q
-
-[](https://arduino.cc "Go to arduino.cc")[](https://docs.arduino.cc)
-
-/
-
-Theme
-
-[Go Back](/hardware/)
-
-UNO Q
-
-##### VENTUNO
-
-##### MKR Family
-
-##### UNO Family
-
-###### Boards
-
-[UNO Mini Limited Edition](/hardware/uno-mini-limited-edition)[UNO Q](/hardware/uno-q)[UNO R4 Minima](/hardware/uno-r4-minima)[UNO R4 WiFi](/hardware/uno-r4-wifi)[UNO R3](/hardware/uno-rev3)[UNO R3 SMD](/hardware/uno-rev3-smd)[UNO WiFi Rev2](/hardware/uno-wifi-rev2)
-
-###### Carriers
-
-[UNO Breakout Carrier](/hardware/uno-breakout-carrier)[UNO Media Carrier](/hardware/uno-media-carrier)
-
-###### Shields
-
-[4 Relays Shield](/hardware/4-relays-shield)[9 Axis Motion Shield](/hardware/9-axis-motion-shield)[Ethernet Shield Rev2](/hardware/ethernet-shield-rev2)[Motor Shield Rev3](/hardware/motor-shield-rev3)[UNO SPE Shield](/hardware/spe-shield)
-
-##### Nano Family
-
-##### Portenta Family
-
-##### Pro Solutions and Kits
-
-##### Nicla Family
-
-##### Opta
-
-##### Education
-
-##### Kits
-
-##### Mega
-
-##### Modulino
-
-##### Classic
-
-##### Accessories
-
-[Home / ](/)[Hardware / ](/hardware/)[UNO Q ](/hardware/uno-q)
-
-# UNO Q
-
-The Arduino UNO Q unlocks a new level of performance for the Arduino ecosystem, blending robust computing power from Qualcomm's advanced Dragonwing™ QRB2210 MPU running a full Debian Linux OS with upstream support, and the real-time responsiveness of a dedicated STM32U585 MCU running Arduino sketches over Zephyr OS - all on a single-board computer.
-
-[User Manual](/tutorials/uno-q/user-manual)[Arduino App Lab](/software/app-lab/getting-started/quickstart/)
-
-Pinout
-
-[Buy now](https://store.arduino.cc/pages/uno-q)
-
-## Downloadable resources
-
-[Pinout (PDF)](/resources/pinouts/ABX00162-full-pinout.pdf)
-
-Datasheet
-
-[Schematics](/resources/schematics/ABX00162-schematics.pdf)[CAD Files](/static/757d9262f8a7b1c02a77636ec1906780/ABX00162-cad-files.zip)[STEP Files](/resources/models/ABX00162-step.zip)
-
-Overview
-
-Features
-
-Tutorials (16)
-
-Tech Specs
-
-Compatibility
-
-Suggested Libraries
-
-The **Arduino® UNO Q** integrates the Qualcomm® QRB2210 Microprocessor (MPU), running a full Debian-based Linux environment, with the STMicroelectronics® STM32U585 Microcontroller (MCU) built on Arm® Cortex®-M33 architecture, all within the compact UNO form factor. This dual-architecture platform combines high-performance computing with deterministic real-time control, delivering the power and versatility needed for modern AI at the edge applications.
-
-Unlock hybrid development with Arduino App Lab, seamlessly uniting Python applications, Arduino sketches, and AI models in a single workflow. From AI-powered vision and sound solutions that react intelligently to their environment to sophisticated smart home systems, UNO Q with Arduino App Lab delivers next-generation embedded innovation to makers, educators, and professionals alike. At the same time, developers enjoy true freedom of choice: program the MCU subsystem with the Arduino IDE, or integrate Arduino CLI into existing workflows with popular editors like VS Code.
-
-Qualcomm Dragonwing™ QRB2210
-
-Includes the powerful Qualcomm Dragonwing™ QRB2210 processor featuring:
-
-  * Quad-core Arm® Cortex®-A53 @ 2.0 GHz
-  * Adreno GPU 3D graphics accelerator
-  * 2x ISP (13 MP + 13 MP or 25 MP) @ 30 fps
-
-
-
-[Overview](https://www.qualcomm.com/products/internet-of-things/robotics-processors/qrb2210)
-
-STM32U585 Arm® Cortex®-M33 32-bit MCU
-
-The UNO Q integrates the STM32U585 microcontroller featuring:
-
-  * Arm® Cortex®-M33 up to 160 MHz
-  * 2 MB flash memory
-  * 786 kB SRAM
-  * Floating Point Unit
-
-
-
-[Datasheet](https://www.st.com/resource/en/datasheet/stm32u585ai.pdf)
-
-Single-Board Computer
-
-You can use the UNO Q as a standalone single-board computer leveraging its built-in **Debian Linux environment**. By using a USB-C dongle with external power delivery connected to the UNO Q USB-C port, you can connect:
-
-  * HDMI display
-  * Mouse and keyboard
-  * USB camera
-  * USB drive
-
-
-  * Ethernet cable
-  * microSD card
-  * USB microphone
-  * USB headphones
-
-
-
-**Note:** Recommended with the **4 GB RAM** UNO Q variant.
-
-Debian Linux OS
-
-The Arduino UNO Q features a built-in **Debian Linux** environment with upstream support powered by its high-performance application processor, allowing you to develop in a familiar Linux environment without additional hardware.
-
-Wireless Connectivity
-
-The WCBN3536A wireless module allows to simultaneously manage WiFi® and Bluetooth® connectivity. The module features:
-
-  * **Wi-Fi® 5** Dual-band (2.4/5 GHz) with onboard antenna
-  * **Bluetooth® 5.1** with onboard antenna
-
-
-
-Easily Expandable
-
-Take the UNO Q even further with its expandability leveraging the following features:
-
-  * **Qwiic connector** for seamless compatibility with Modulino nodes
-  * **Traditional UNO headers** allowing you to stack official or custom shields on top of the UNO Q
-  * **New bottom high-speed connectors** for using carriers to connect MIPI-CSI cameras, MIPI-DSI displays, analog audio, and much more
-
-
-
-Multiple IDE Compatibility
-
-The UNO Q is designed for flexible development, with first-class support for the **Arduino App Lab** and compatibility with the latest **Arduino IDE 2.0+**.
-
-  * **Arduino App Lab** – Develop for both the onboard MPU and MCU with ease. Recommended for a full development experience.
-  * **Arduino IDE 2.0+** – Program only the MCU using the beloved Arduino IDE.
-
-
-
-Remote Procedure Call (RPC)
-
-A built-in RPC library (i.e., Arduino Bridge) brings together the MPU running Linux and the microcontroller so you can create powerful and responsive applications in both worlds.
-
-#### Certifications
-
-ICASAAnatelWPCIMDAFCC (DTS)FCC (DSS)NCCKCFCC (NII)CEUKCAISEDSRRCOFCA
-
-#### Connect and Contribute
-
-[Project Hub](https://projecthub.arduino.cc/?value=UNO Q)[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/c/hardware/uno-familyd/uno-q/222)
-
-[Product Compliance](/certifications/)[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
+[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
 
 #### Was this article helpful?
 
@@ -1176,13 +378,15 @@ Power your UNO R4 board through the VIN pin or the barrel jack at up to 6-24 V.
 
 #### Certifications
 
-RCMFCCISEDCE (RED)UKCACEMICKC
+ISEDRCMFCCCE (RED)CEUKCAMICKC
 
 #### Connect and Contribute
 
 [Project Hub](https://projecthub.arduino.cc/?value=UNO R4 WiFi)[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/c/hardware/uno-r4/uno-r4-wifi/189)
 
-[Product Compliance](/certifications/)[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
+[Product Compliance](/certifications/)[Product Index](/product-index/)
+
+[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
 
 #### Was this article helpful?
 
@@ -1206,7 +410,7 @@ Cookie Settings
 
 ================================================================================
 
-# Page: https://docs.arduino.cc/hardware/usb-camera
+# Page: https://docs.arduino.cc/hardware/uno-breakout-carrier
 
 [](https://arduino.cc "Go to arduino.cc")[](https://docs.arduino.cc)
 
@@ -1216,7 +420,133 @@ Theme
 
 [Go Back](/hardware/)
 
-USB Camera
+UNO Breakout Carrier
+
+##### VENTUNO
+
+##### MKR Family
+
+##### UNO Family
+
+###### Boards
+
+[UNO Mini Limited Edition](/hardware/uno-mini-limited-edition)[UNO Q](/hardware/uno-q)[UNO R4 Minima](/hardware/uno-r4-minima)[UNO R4 WiFi](/hardware/uno-r4-wifi)[UNO R3](/hardware/uno-rev3)[UNO R3 SMD](/hardware/uno-rev3-smd)[UNO WiFi Rev2](/hardware/uno-wifi-rev2)
+
+###### Carriers
+
+[UNO Breakout Carrier](/hardware/uno-breakout-carrier)[UNO Media Carrier](/hardware/uno-media-carrier)
+
+###### Shields
+
+[4 Relays Shield](/hardware/4-relays-shield)[9 Axis Motion Shield](/hardware/9-axis-motion-shield)[Ethernet Shield Rev2](/hardware/ethernet-shield-rev2)[Motor Shield Rev3](/hardware/motor-shield-rev3)[UNO SPE Shield](/hardware/spe-shield)
+
+##### Nano Family
+
+##### Portenta Family
+
+##### Pro Solutions and Kits
+
+##### Nicla Family
+
+##### Opta
+
+##### Education
+
+##### Kits
+
+##### Mega
+
+##### Modulino
+
+##### Classic
+
+##### Accessories
+
+[Home / ](/)[Hardware / ](/hardware/)[UNO Breakout Carrier ](/hardware/uno-breakout-carrier)
+
+# UNO Breakout Carrier
+
+The Arduino UNO Breakout Carrier is designed to give developers complete, direct access to relevant signal available on the UNO Q’s JMEDIA and JMISC high-speed connectors.
+
+[Datasheet](https://docs.arduino.cc/resources/datasheets/ASX00085-datasheet.pdf)
+
+Pinout
+
+[Buy now](https://store.arduino.cc/products/uno-breakout-carrier)
+
+## Downloadable resources
+
+[Pinout (PDF)](/resources/pinouts/ASX00085-full-pinout.pdf)[Datasheet](/resources/datasheets/ASX00085-datasheet.pdf)[Schematics](/resources/schematics/ASX00085-schematics.pdf)[CAD Files](/static/77244a80f57dcd43254f4c2c978efcf1/ASX00085-cad-files.zip)[STEP Files](/resources/models/ASX00085-step.zip)
+
+Features
+
+Tutorials (1)
+
+Tech Specs
+
+Compatibility
+
+Suggested Libraries
+
+The **UNO Breakout Carrier** expands the capabilities of the Arduino UNO Q by providing complete, direct access to relevant signal available on the JMEDIA and JMISC high-speed connectors. Ideal for advanced prototyping, testing, and integration work, the UNO Breakout Carrier safely exposes audio, I2C, SPI, UART, PWM, power rails, and control signals to standard headers. It eliminates the need for complex adapters or soldering, making it the ultimate tool for accelerating hardware validation and simplifying troubleshooting.
+
+Standard 2.54 mm Male Headers
+
+Connect the UNO Q to custom circuits, measurement equipment, or third-party modules effortlessly. The clearly labeled dual 2x20 header rows allow for fast, reliable wiring without the need for complex adapters or soldering.
+
+Direct High-Speed Signal Access
+
+Unlocks the full potential of the UNO Q's advanced interfaces by safely routing Audio, I2C, SPI, UART, PWM, PSSI, and GPIO signals directly to your custom peripherals and interface boards. 
+
+Advanced Audio Prototyping
+
+Fully exposes crucial multimedia interfaces—including HP OUT, LINE OUT, MIC IN, and EAR OUT—making it the perfect platform for developing, integrating, and testing smart audio and complex multimedia systems.
+
+Simplified Hardware Debugging
+
+Designed for R&D and test engineers, the accessible layout allows for quick attachment of oscilloscopes and logic analyzers. It enables rapid signal integrity testing and compliance validation across all critical communication buses.
+
+#### Connect and Contribute
+
+[Project Hub](https://projecthub.arduino.cc/?value=UNO Breakout Carrier)[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/c/official-hardware/uno-family/uno-breakout-carrier/228)
+
+[Product Compliance](/certifications/)[Product Index](/product-index/)
+
+[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
+
+#### Was this article helpful?
+
+Back to top
+
+© 2026 Arduino
+
+[Trademarks & Copyrights](https://arduino.cc/en/trademark)
+
+[Whistleblowing](https://secure.ethicspoint.com/domain/media/en/gui/33575/)
+
+[Digital Services Act](https://arduino.cc/en/digital-services-act)
+
+[Terms of Service](https://arduino.cc/en/terms-conditions)
+
+[Privacy Policy](https://arduino.cc/en/privacy-policy)
+
+[Security](https://arduino.cc/en/security)
+
+Cookie Settings
+
+================================================================================
+
+# Page: https://docs.arduino.cc/hardware/usb-c-hub-8-in-1
+
+[](https://arduino.cc "Go to arduino.cc")[](https://docs.arduino.cc)
+
+/
+
+Theme
+
+[Go Back](/hardware/)
+
+USB-C Hub (8 in 1)
 
 ##### VENTUNO
 
@@ -1250,17 +580,139 @@ USB Camera
 
 [Bughopper](/hardware/bughopper)[USB-C Cable (24-pin)](/hardware/usb-c-cable-24-pin)[USB-C Hub (8 in 1)](/hardware/usb-c-hub-8-in-1)[USB-C Power Supply (45W)](/hardware/usb-c-power-supply-45w)[USB-C Power Supply (65W)](/hardware/usb-c-power-supply-65w)[USB Camera](/hardware/usb-camera)
 
-[Home / ](/)[Hardware / ](/hardware/)[USB Camera ](/hardware/usb-camera)
+[Home / ](/)[Hardware / ](/hardware/)[USB-C Hub (8 in 1) ](/hardware/usb-c-hub-8-in-1)
 
-# USB Camera
+# USB-C Hub (8 in 1)
 
-The Arduino® USB Camera is a compact, plug-and-play camera accessory for the Arduino® UNO Q and VENTUNO Q. Built around the Sony IMX376 image sensor, it captures up to 3840 × 2160 (UHD 4K) video and is recognized automatically as a standard USB Video Class (UVC) device, with no drivers to install. It features an autofocus lens, an integrated LED ring light, and a built-in microphone.
+The Arduino® USB-C Hub (8 in 1) is a compact multiport adapter that expands a single USB-C port into eight functional interfaces, including power delivery, USB data ports, HDMI video output, Ethernet connectivity, and SD/TF card readers. With its plug-and-play design and broad OS compatibility, it provides I/O expansion for USB-C devices in development, prototyping, and deployment scenarios.
 
-[Buy now](https://store.arduino.cc/products/usb-camera)
+[Buy now](https://store.arduino.cc/products/usb-c-hub)
 
 ## Downloadable resources
 
-[Datasheet](/resources/datasheets/TPX00246-datasheet.pdf)
+[Datasheet](/resources/datasheets/TPX00241-datasheet.pdf)
+
+Features
+
+Tech Specs
+
+Suggested Libraries
+
+The **Arduino® USB-C Hub (8 in 1)** expands a single USB-C port into eight functional interfaces. The compact hub provides power delivery, USB data ports, HDMI video output, Ethernet connectivity, and card readers.
+
+Eight Ports
+
+USB-C PD (65 W), USB-C Data, USB-A 3.0 (5 Gbps), USB-A 2.0, HDMI (4K @ 30 Hz), RJ45 Ethernet (100 Mbps), SD card reader, and TF card reader.
+
+Video Output
+
+HDMI output supports up to 4K resolution (3840 × 2160) at 30 Hz with audio pass-through.
+
+Power Delivery
+
+USB-C PD port supports up to 65 W power delivery with pass-through to connected devices.
+
+Network Connectivity
+
+RJ45 Ethernet port for wired network connection (10/100 Mbps).
+
+Card Readers
+
+SD and TF (microSD) card readers support UHS-I and UHS-II formats. Both readers can be used simultaneously.
+
+#### Connect and Contribute
+
+[Project Hub](https://projecthub.arduino.cc/?value=USB-C Hub \(8 in 1\))[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/)
+
+[Product Compliance](/certifications/)[Product Index](/product-index/)
+
+[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
+
+#### Was this article helpful?
+
+Back to top
+
+© 2026 Arduino
+
+[Trademarks & Copyrights](https://arduino.cc/en/trademark)
+
+[Whistleblowing](https://secure.ethicspoint.com/domain/media/en/gui/33575/)
+
+[Digital Services Act](https://arduino.cc/en/digital-services-act)
+
+[Terms of Service](https://arduino.cc/en/terms-conditions)
+
+[Privacy Policy](https://arduino.cc/en/privacy-policy)
+
+[Security](https://arduino.cc/en/security)
+
+Cookie Settings
+
+================================================================================
+
+# Page: https://docs.arduino.cc/hardware/nano-xl-connector-carrier
+
+[](https://arduino.cc "Go to arduino.cc")[](https://docs.arduino.cc)
+
+/
+
+Theme
+
+[Go Back](/hardware/)
+
+Nano XL Link Connector Carrier
+
+##### VENTUNO
+
+##### MKR Family
+
+##### UNO Family
+
+##### Nano Family
+
+###### Boards
+
+[Nano](/hardware/nano)[Nano 33 BLE](/hardware/nano-33-ble)[Nano 33 BLE Rev2](/hardware/nano-33-ble-rev2)[Nano 33 BLE Sense](/hardware/nano-33-ble-sense)[Nano 33 BLE Sense Rev2](/hardware/nano-33-ble-sense-rev2)[Nano 33 IoT](/hardware/nano-33-iot)[Nano ESP32](/hardware/nano-esp32)[Nano Every](/hardware/nano-every)[Nano Matter](/hardware/nano-matter)[Nano R4](/hardware/nano-r4)[Nano RP2040 Connect](/hardware/nano-rp2040-connect)[Nano XL Link](/hardware/nano-xl-link)
+
+###### Carriers
+
+[Nano Connector Carrier](/hardware/nano-connector-carrier)[Nano Motor Carrier](/hardware/nano-motor-carrier)[Nano Screw Terminal Adapter](/hardware/nano-screw-terminal-adapter)[Nano XL Link Connector Carrier](/hardware/nano-xl-connector-carrier)
+
+##### Portenta Family
+
+##### Pro Solutions and Kits
+
+##### Nicla Family
+
+##### Opta
+
+##### Education
+
+##### Kits
+
+##### Mega
+
+##### Modulino
+
+##### Classic
+
+##### Accessories
+
+[Home / ](/)[Hardware / ](/hardware/)[Nano XL Link Connector Carrier ](/hardware/nano-xl-connector-carrier)
+
+# Nano XL Link Connector Carrier
+
+The Nano XL Link Connector Carrier brings robust industrial connectivity with CAN bus, RS-485, Ethernet, and more, making the transition from prototyping to industrial deployment easier than ever.
+
+[User Manual](/tutorials/nano-xl-connector-carrier/user-manual/)[Nano XL Link](/hardware/nano-xl-link)
+
+Pinout
+
+[Buy now](https://store.arduino.cc/pages/nano-xl-link)
+
+## Downloadable resources
+
+[Pinout (PDF)](/resources/pinouts/ASX00090-full-pinout.pdf)[Datasheet](/resources/datasheets/ASX00090-datasheet.pdf)[Schematics](/resources/schematics/ASX00090-schematics.pdf)[CAD Files](/static/9937c36e3d0c57e5783f68118daa5fea/ASX00090-cad-files.zip)[STEP Files](/resources/models/ASX00090-step.zip)[Power Tree](/static/9b9cd6c7ac66950b0b923217c79f37f6/ASX00090-power-tree.pdf)[Block Diagram](/static/8cf76f18be88bdd67ccb1600fd8e99c3/ASX00090-block-diagram.pdf)
 
 Features
 
@@ -1272,29 +724,39 @@ Compatibility
 
 Suggested Libraries
 
-The Arduino® USB Camera is a compact camera accessory for the Arduino® UNO Q and VENTUNO Q boards. Built around the Sony IMX376 image sensor, it captures up to 3840 × 2160 (UHD 4K) video and connects over USB as a standard USB Video Class (UVC) device, requiring no drivers. It combines an autofocus lens, an integrated LED ring light, and a built-in microphone for video capture, streaming, and vision-based applications.
+This product expands the Nano XL Link development board's capabilities by adding robust industrial connectivity via CAN bus, RS-485, and Ethernet. Serving as both a DIN-rail-mountable solution and a reference design, the Nano XL Link Connector Carrier is the ultimate tool for a seamless transition from rapid prototyping to production-ready deployments.
 
-4K Video Capture
+Industrial Communication Interfaces
 
-Sony IMX376 image sensor capturing up to 3840 × 2160 (UHD 4K) at 30 fps in MJPEG.
+Equipped with robust screw terminals for RS-485 and CAN bus connections, ensuring reliable data acquisition and heavy machinery control even in high-vibration industrial environments.
 
-Plug-and-Play UVC
+Built-in Ethernet Port
 
-USB Video Class (UVC) compliance for automatic, driver-free recognition on the UNO Q and VENTUNO Q.
+Transform your setup into a wired IoT gateway. The integrated RJ45 Ethernet port facilitates secure, real-time data transmission to local SCADA systems or cloud analytics servers.
 
-Autofocus Lens
+Wireless Expansion Support
 
-Autofocus from 20 cm to infinity, with an F/2.0 lens and an 80° diagonal field of view.
+Features a dedicated 2x4 female header specifically designed to host an ESP8266 (ESP-01) WiFi module, allowing you to easily upgrade your wired infrastructure with wireless communication capabilities.
 
-Ring Light & Microphone
+Plug-and-Play Ecosystem
 
-Integrated LED ring light with warm and cool white settings, plus a built-in microphone for capture, conferencing, and content creation.
+Accelerate prototyping with the onboard Qwiic I2C connector, enabling frictionless integration with a wide range of external sensors and modules without soldering.
+
+Full Pinout Access & Debugging
+
+Dual 2x20 breakout headers expose all standard and extended host board pins. Additionally, a dedicated 2x5 1.27mm SWD connector provides deep access for low-level programming and advanced debugging.
+
+Industrial Power Input
+
+The dedicated Power IN screw terminal accepts a wide +7-24V input range (VIN) to power the carrier, protected by onboard polarity-reverse and TVS diodes for electrical safety.
 
 #### Connect and Contribute
 
-[Project Hub](https://projecthub.arduino.cc/?value=USB Camera)[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/c/official-hardware/accessories/usb-camera/233)
+[Project Hub](https://projecthub.arduino.cc/?value=Nano XL Link Connector Carrier)[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/c/official-hardware/nano-family/87)
 
-[Product Compliance](/certifications/)[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
+[Product Compliance](/certifications/)[Product Index](/product-index/)
+
+[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
 
 #### Was this article helpful?
 
@@ -1471,13 +933,573 @@ The converging point of development across NPU, CPU, GPU, and MCU platforms, uni
 
 #### Certifications
 
-CEUKCA
+UKCACE
 
 #### Connect and Contribute
 
 [Project Hub](https://projecthub.arduino.cc/?value=VENTUNO Q)[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/c/official-hardware/ventuno-q/227)
 
-[Product Compliance](/certifications/)[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
+[Product Compliance](/certifications/)[Product Index](/product-index/)
+
+[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
+
+#### Was this article helpful?
+
+Back to top
+
+© 2026 Arduino
+
+[Trademarks & Copyrights](https://arduino.cc/en/trademark)
+
+[Whistleblowing](https://secure.ethicspoint.com/domain/media/en/gui/33575/)
+
+[Digital Services Act](https://arduino.cc/en/digital-services-act)
+
+[Terms of Service](https://arduino.cc/en/terms-conditions)
+
+[Privacy Policy](https://arduino.cc/en/privacy-policy)
+
+[Security](https://arduino.cc/en/security)
+
+Cookie Settings
+
+================================================================================
+
+# Page: https://docs.arduino.cc/hardware/usb-c-power-supply-65w
+
+[](https://arduino.cc "Go to arduino.cc")[](https://docs.arduino.cc)
+
+/
+
+Theme
+
+[Go Back](/hardware/)
+
+USB-C Power Supply (65W)
+
+##### VENTUNO
+
+##### MKR Family
+
+##### UNO Family
+
+##### Nano Family
+
+##### Portenta Family
+
+##### Pro Solutions and Kits
+
+##### Nicla Family
+
+##### Opta
+
+##### Education
+
+##### Kits
+
+##### Mega
+
+##### Modulino
+
+##### Classic
+
+##### Accessories
+
+###### Accessories
+
+[Bughopper](/hardware/bughopper)[USB-C Cable (24-pin)](/hardware/usb-c-cable-24-pin)[USB-C Hub (8 in 1)](/hardware/usb-c-hub-8-in-1)[USB-C Power Supply (45W)](/hardware/usb-c-power-supply-45w)[USB-C Power Supply (65W)](/hardware/usb-c-power-supply-65w)[USB Camera](/hardware/usb-camera)
+
+[Home / ](/)[Hardware / ](/hardware/)[USB-C Power Supply (65W) ](/hardware/usb-c-power-supply-65w)
+
+# USB-C Power Supply (65W)
+
+The Arduino® USB-C Power Supply (65W) is a compact wall adapter for USB-C devices that support USB Power Delivery (PD). Recommended as the power source for the Arduino® VENTUNO™ Q, it features a foldable plug for easy transport and interchangeable EU and UK plugs. A USB-C to jack adapter (20 VDC X 3A) is also included for devices with a DC barrel jack input.
+
+[Buy now](https://store.arduino.cc/products/usb-c-power-supply-65w)
+
+## Downloadable resources
+
+[Datasheet](/resources/datasheets/TPX00256-datasheet.pdf)
+
+Features
+
+Tech Specs
+
+Compatibility
+
+Suggested Libraries
+
+The Arduino® USB-C Power Supply (65W) delivers up to 65 W to USB-C devices through the USB Power Delivery (PD) protocol, across five voltage profiles (5, 9, 12, 15, and 20 VDC), automatically negotiating the optimal output for the connected device. It is the recommended power source for the Arduino® VENTUNO™ Q board, and features a foldable plug with interchangeable EU and UK options.
+
+Power Output
+
+Five voltage profiles: 5, 9, 12, 15, and 20 VDC, with a maximum output of 65 W.
+
+USB Power Delivery 3.0
+
+USB PD 3.0 support for automatic voltage and current negotiation.
+
+Regional Plugs
+
+Integrated foldable US plug, plus interchangeable EU and UK plugs that swap without tools.
+
+Safety Protection
+
+Over-current, short-circuit, and over-voltage protection with automatic recovery.
+
+#### Connect and Contribute
+
+[Project Hub](https://projecthub.arduino.cc/?value=USB-C Power Supply \(65W\))[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/)
+
+[Product Compliance](/certifications/)[Product Index](/product-index/)
+
+[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
+
+#### Was this article helpful?
+
+Back to top
+
+© 2026 Arduino
+
+[Trademarks & Copyrights](https://arduino.cc/en/trademark)
+
+[Whistleblowing](https://secure.ethicspoint.com/domain/media/en/gui/33575/)
+
+[Digital Services Act](https://arduino.cc/en/digital-services-act)
+
+[Terms of Service](https://arduino.cc/en/terms-conditions)
+
+[Privacy Policy](https://arduino.cc/en/privacy-policy)
+
+[Security](https://arduino.cc/en/security)
+
+Cookie Settings
+
+================================================================================
+
+# Page: https://docs.arduino.cc/hardware/usb-camera
+
+[](https://arduino.cc "Go to arduino.cc")[](https://docs.arduino.cc)
+
+/
+
+Theme
+
+[Go Back](/hardware/)
+
+USB Camera
+
+##### VENTUNO
+
+##### MKR Family
+
+##### UNO Family
+
+##### Nano Family
+
+##### Portenta Family
+
+##### Pro Solutions and Kits
+
+##### Nicla Family
+
+##### Opta
+
+##### Education
+
+##### Kits
+
+##### Mega
+
+##### Modulino
+
+##### Classic
+
+##### Accessories
+
+###### Accessories
+
+[Bughopper](/hardware/bughopper)[USB-C Cable (24-pin)](/hardware/usb-c-cable-24-pin)[USB-C Hub (8 in 1)](/hardware/usb-c-hub-8-in-1)[USB-C Power Supply (45W)](/hardware/usb-c-power-supply-45w)[USB-C Power Supply (65W)](/hardware/usb-c-power-supply-65w)[USB Camera](/hardware/usb-camera)
+
+[Home / ](/)[Hardware / ](/hardware/)[USB Camera ](/hardware/usb-camera)
+
+# USB Camera
+
+The Arduino® USB Camera is a compact, plug-and-play camera accessory for the Arduino® UNO Q and VENTUNO Q. Built around the Sony IMX376 image sensor, it captures up to 3840 × 2160 (UHD 4K) video and is recognized automatically as a standard USB Video Class (UVC) device, with no drivers to install. It features an autofocus lens, an integrated LED ring light, and a built-in microphone.
+
+[Buy now](https://store.arduino.cc/products/usb-camera)
+
+## Downloadable resources
+
+[Datasheet](/resources/datasheets/TPX00246-datasheet.pdf)
+
+Features
+
+Tutorials (1)
+
+Tech Specs
+
+Compatibility
+
+Suggested Libraries
+
+The Arduino® USB Camera is a compact camera accessory for the Arduino® UNO Q and VENTUNO Q boards. Built around the Sony IMX376 image sensor, it captures up to 3840 × 2160 (UHD 4K) video and connects over USB as a standard USB Video Class (UVC) device, requiring no drivers. It combines an autofocus lens, an integrated LED ring light, and a built-in microphone for video capture, streaming, and vision-based applications.
+
+4K Video Capture
+
+Sony IMX376 image sensor capturing up to 3840 × 2160 (UHD 4K) at 30 fps in MJPEG.
+
+Plug-and-Play UVC
+
+USB Video Class (UVC) compliance for automatic, driver-free recognition on the UNO Q and VENTUNO Q.
+
+Autofocus Lens
+
+Autofocus from 20 cm to infinity, with an F/2.0 lens and an 80° diagonal field of view.
+
+Ring Light & Microphone
+
+Integrated LED ring light with warm and cool white settings, plus a built-in microphone for capture, conferencing, and content creation.
+
+#### Connect and Contribute
+
+[Project Hub](https://projecthub.arduino.cc/?value=USB Camera)[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/c/official-hardware/accessories/usb-camera/233)
+
+[Product Compliance](/certifications/)[Product Index](/product-index/)
+
+[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
+
+#### Was this article helpful?
+
+Back to top
+
+© 2026 Arduino
+
+[Trademarks & Copyrights](https://arduino.cc/en/trademark)
+
+[Whistleblowing](https://secure.ethicspoint.com/domain/media/en/gui/33575/)
+
+[Digital Services Act](https://arduino.cc/en/digital-services-act)
+
+[Terms of Service](https://arduino.cc/en/terms-conditions)
+
+[Privacy Policy](https://arduino.cc/en/privacy-policy)
+
+[Security](https://arduino.cc/en/security)
+
+Cookie Settings
+
+================================================================================
+
+# Page: https://docs.arduino.cc/hardware/uno-q
+
+[](https://arduino.cc "Go to arduino.cc")[](https://docs.arduino.cc)
+
+/
+
+Theme
+
+[Go Back](/hardware/)
+
+UNO Q
+
+##### VENTUNO
+
+##### MKR Family
+
+##### UNO Family
+
+###### Boards
+
+[UNO Mini Limited Edition](/hardware/uno-mini-limited-edition)[UNO Q](/hardware/uno-q)[UNO R4 Minima](/hardware/uno-r4-minima)[UNO R4 WiFi](/hardware/uno-r4-wifi)[UNO R3](/hardware/uno-rev3)[UNO R3 SMD](/hardware/uno-rev3-smd)[UNO WiFi Rev2](/hardware/uno-wifi-rev2)
+
+###### Carriers
+
+[UNO Breakout Carrier](/hardware/uno-breakout-carrier)[UNO Media Carrier](/hardware/uno-media-carrier)
+
+###### Shields
+
+[4 Relays Shield](/hardware/4-relays-shield)[9 Axis Motion Shield](/hardware/9-axis-motion-shield)[Ethernet Shield Rev2](/hardware/ethernet-shield-rev2)[Motor Shield Rev3](/hardware/motor-shield-rev3)[UNO SPE Shield](/hardware/spe-shield)
+
+##### Nano Family
+
+##### Portenta Family
+
+##### Pro Solutions and Kits
+
+##### Nicla Family
+
+##### Opta
+
+##### Education
+
+##### Kits
+
+##### Mega
+
+##### Modulino
+
+##### Classic
+
+##### Accessories
+
+[Home / ](/)[Hardware / ](/hardware/)[UNO Q ](/hardware/uno-q)
+
+# UNO Q
+
+The Arduino UNO Q unlocks a new level of performance for the Arduino ecosystem, blending robust computing power from Qualcomm's advanced Dragonwing™ QRB2210 MPU running a full Debian Linux OS with upstream support, and the real-time responsiveness of a dedicated STM32U585 MCU running Arduino sketches over Zephyr OS - all on a single-board computer.
+
+[User Manual](/tutorials/uno-q/user-manual)[Arduino App Lab](/software/app-lab/getting-started/quickstart/)
+
+Pinout
+
+[Buy now](https://store.arduino.cc/pages/uno-q)
+
+## Downloadable resources
+
+[Pinout (PDF)](/resources/pinouts/ABX00162-full-pinout.pdf)
+
+Datasheet
+
+[Schematics](/resources/schematics/ABX00162-schematics.pdf)[CAD Files](/static/757d9262f8a7b1c02a77636ec1906780/ABX00162-cad-files.zip)[STEP Files](/resources/models/ABX00162-step.zip)
+
+Overview
+
+Features
+
+Tutorials (17)
+
+Tech Specs
+
+Compatibility
+
+Suggested Libraries
+
+The **Arduino® UNO Q** integrates the Qualcomm® QRB2210 Microprocessor (MPU), running a full Debian-based Linux environment, with the STMicroelectronics® STM32U585 Microcontroller (MCU) built on Arm® Cortex®-M33 architecture, all within the compact UNO form factor. This dual-architecture platform combines high-performance computing with deterministic real-time control, delivering the power and versatility needed for modern AI at the edge applications.
+
+Unlock hybrid development with Arduino App Lab, seamlessly uniting Python applications, Arduino sketches, and AI models in a single workflow. From AI-powered vision and sound solutions that react intelligently to their environment to sophisticated smart home systems, UNO Q with Arduino App Lab delivers next-generation embedded innovation to makers, educators, and professionals alike. At the same time, developers enjoy true freedom of choice: program the MCU subsystem with the Arduino IDE, or integrate Arduino CLI into existing workflows with popular editors like VS Code.
+
+Qualcomm Dragonwing™ QRB2210
+
+Includes the powerful Qualcomm Dragonwing™ QRB2210 processor featuring:
+
+  * Quad-core Arm® Cortex®-A53 @ 2.0 GHz
+  * Adreno GPU 3D graphics accelerator
+  * 2x ISP (13 MP + 13 MP or 25 MP) @ 30 fps
+
+
+
+[Overview](https://www.qualcomm.com/products/internet-of-things/robotics-processors/qrb2210)
+
+STM32U585 Arm® Cortex®-M33 32-bit MCU
+
+The UNO Q integrates the STM32U585 microcontroller featuring:
+
+  * Arm® Cortex®-M33 up to 160 MHz
+  * 2 MB flash memory
+  * 786 kB SRAM
+  * Floating Point Unit
+
+
+
+[Datasheet](https://www.st.com/resource/en/datasheet/stm32u585ai.pdf)
+
+Single-Board Computer
+
+You can use the UNO Q as a standalone single-board computer leveraging its built-in **Debian Linux environment**. By using a USB-C dongle with external power delivery connected to the UNO Q USB-C port, you can connect:
+
+  * HDMI display
+  * Mouse and keyboard
+  * USB camera
+  * USB drive
+
+
+  * Ethernet cable
+  * microSD card
+  * USB microphone
+  * USB headphones
+
+
+
+**Note:** Recommended with the **4 GB RAM** UNO Q variant.
+
+Debian Linux OS
+
+The Arduino UNO Q features a built-in **Debian Linux** environment with upstream support powered by its high-performance application processor, allowing you to develop in a familiar Linux environment without additional hardware.
+
+Wireless Connectivity
+
+The WCBN3536A wireless module allows to simultaneously manage WiFi® and Bluetooth® connectivity. The module features:
+
+  * **Wi-Fi® 5** Dual-band (2.4/5 GHz) with onboard antenna
+  * **Bluetooth® 5.1** with onboard antenna
+
+
+
+Easily Expandable
+
+Take the UNO Q even further with its expandability leveraging the following features:
+
+  * **Qwiic connector** for seamless compatibility with Modulino nodes
+  * **Traditional UNO headers** allowing you to stack official or custom shields on top of the UNO Q
+  * **New bottom high-speed connectors** for using carriers to connect MIPI-CSI cameras, MIPI-DSI displays, analog audio, and much more
+
+
+
+Multiple IDE Compatibility
+
+The UNO Q is designed for flexible development, with first-class support for the **Arduino App Lab** and compatibility with the latest **Arduino IDE 2.0+**.
+
+  * **Arduino App Lab** – Develop for both the onboard MPU and MCU with ease. Recommended for a full development experience.
+  * **Arduino IDE 2.0+** – Program only the MCU using the beloved Arduino IDE.
+
+
+
+Remote Procedure Call (RPC)
+
+A built-in RPC library (i.e., Arduino Bridge) brings together the MPU running Linux and the microcontroller so you can create powerful and responsive applications in both worlds.
+
+#### Certifications
+
+AnatelICASAIMDAWPCFCC (DSS)NCCFCC (DTS)FCC (NII)KCCEUKCAISEDSRRCOFCA
+
+#### Connect and Contribute
+
+[Project Hub](https://projecthub.arduino.cc/?value=UNO Q)[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/c/hardware/uno-familyd/uno-q/222)
+
+[Product Compliance](/certifications/)[Product Index](/product-index/)
+
+[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
+
+#### Was this article helpful?
+
+Back to top
+
+© 2026 Arduino
+
+[Trademarks & Copyrights](https://arduino.cc/en/trademark)
+
+[Whistleblowing](https://secure.ethicspoint.com/domain/media/en/gui/33575/)
+
+[Digital Services Act](https://arduino.cc/en/digital-services-act)
+
+[Terms of Service](https://arduino.cc/en/terms-conditions)
+
+[Privacy Policy](https://arduino.cc/en/privacy-policy)
+
+[Security](https://arduino.cc/en/security)
+
+Cookie Settings
+
+================================================================================
+
+# Page: https://docs.arduino.cc/hardware/starter-kit-r4
+
+[](https://arduino.cc "Go to arduino.cc")[](https://docs.arduino.cc)
+
+/
+
+Theme
+
+[Go Back](/hardware/)
+
+Starter Kit R4
+
+##### VENTUNO
+
+##### MKR Family
+
+##### UNO Family
+
+##### Nano Family
+
+##### Portenta Family
+
+##### Pro Solutions and Kits
+
+##### Nicla Family
+
+##### Opta
+
+##### Education
+
+##### Kits
+
+###### Maker
+
+[Matter Discovery Bundle](/hardware/discovery-bundle)[IoT Bundle](/hardware/iot-bundle)[Make Your UNO Kit](/hardware/make-your-uno-kit)[Nesso N1](/hardware/nesso-n1)[Plant Watering Kit](/hardware/plant-watering-kit)[Plug and Make Kit](/hardware/plug-and-make-kit)[Starter Kit R4](/hardware/starter-kit-r4)
+
+##### Mega
+
+##### Modulino
+
+##### Classic
+
+##### Accessories
+
+[Home / ](/)[Hardware / ](/hardware/)[Starter Kit R4 ](/hardware/starter-kit-r4)
+
+# Starter Kit R4
+
+The Arduino® Starter Kit R4 is your hands-on introduction to the world of electronics and programming. This all-in-one kit includes everything you need to get started: a powerful [Arduino UNO R4 WiFi](../../hardware/uno-r4-wifi/), a wide selection of electronic components, and a detailed project book. Follow 13+ easy projects to learn the fundamentals, from making LEDs blink to controlling motors and reading sensors. Once you master the basics, online content will guide you in using the board's advanced features: Wi-Fi®, Bluetooth®, and the 12x8 LED matrix, to build Internet of Things projects.
+
+[Go To Course](https://courses.arduino.cc/starter-kit-r4/)
+
+[Buy now](https://store.arduino.cc/products/starter-kit-r4)
+
+## Downloadable resources
+
+[Datasheet](/resources/datasheets/K000007_R4-datasheet.pdf)
+
+Features
+
+Tech Specs
+
+Compatibility
+
+Suggested Libraries
+
+The Arduino Starter Kit R4 includes everything you need to dive into the world of electronics and IoT. Based on the powerful UNO R4 WiFi, this kit guides you through 14 hands-on projects with a printed book and offers even more online.
+
+Next‑Gen Innovation with UNO R4 WiFi
+
+The kit is built around the powerful Arduino UNO R4 WiFi, featuring a 32-bit microcontroller, Wi-Fi®, Bluetooth®, and a 12x8 LED matrix for dynamic projects.
+
+[Learn More](https://www.arduino.cc/starterkit)
+
+All-In-One Kit
+
+Includes a wide selection of sensors, actuators, and electronic components to build 14 guided projects and countless others.
+
+Master Electronics from the Ground Up
+
+Comes with a detailed, full-color project book that guides you from basic electronics to more complex concepts, making learning hands-on and fun.
+
+Global Learning, Local Language Support
+
+All book content and online projects are available in English, Spanish, Italian, German, and French, accessible and easy to learn for makers worldwide.
+
+Unlock Endless Possibilities Beyond the Book
+
+Access additional projects online and learn how to connect your creations to the Arduino Cloud, bringing your ideas to the digital world.
+
+AI-Powered Guidance for Every Beginner
+
+Built into the Arduino online editor, the AI assistant helps beginners overcome coding challenges with smart suggestions, answers, and inspiration.
+
+Earn Your Official Arduino Certification
+
+Use the exam voucher included in the box to take one attempt at the official Arduino Certification exam online, and validate your new skills with an internationally recognized certificate.
+
+[Certification](https://www.arduino.cc/education/certification/)
+
+#### Connect and Contribute
+
+[Project Hub](https://projecthub.arduino.cc/?value=Starter Kit R4)[GitHub Repository](https://github.com/arduino/docs-content)[Forum](https://forum.arduino.cc/)
+
+[Product Compliance](/certifications/)[Product Index](/product-index/)
+
+[Help Center](https://support.arduino.cc/hc/en-us/articles/9264736457500-Hardware-Support)[Trademarks & Licensing](https://www.arduino.cc/en/trademark/)
 
 #### Was this article helpful?
 

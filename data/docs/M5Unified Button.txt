@@ -1,6 +1,6 @@
 ---
 doc_type: M5Unified Button
-crawled_at: 2026/11/29 13:01:59
+crawled_at: 2026/12/06 13:22:13
 first_url: https://docs.m5stack.com/ja/arduino/m5unified/button_class/
 ---
 
@@ -752,6 +752,74 @@ StackChan
 ##### 
 
 [ Wakeup ](/en/arduino/stackchan/wakeup)
+
+#### 
+
+CoreP4X 
+
+##### 
+
+[ クイックスタート ](/en/arduino/corep4x/program)
+
+##### 
+
+[ Battery ](/en/arduino/corep4x/battery)
+
+##### 
+
+[ Display ](/en/arduino/corep4x/display)
+
+##### 
+
+[ Ethernet ](/en/arduino/corep4x/ethernet)
+
+##### 
+
+[ WiFi ](/en/arduino/corep4x/wifi)
+
+##### 
+
+[ IMU ](/en/arduino/corep4x/imu)
+
+##### 
+
+[ IR ](/en/arduino/corep4x/ir)
+
+##### 
+
+[ MIC ](/en/arduino/corep4x/mic)
+
+##### 
+
+[ microSD ](/en/arduino/corep4x/microsd)
+
+##### 
+
+[ RTC ](/en/arduino/corep4x/rtc)
+
+##### 
+
+[ Speaker ](/en/arduino/corep4x/speaker)
+
+##### 
+
+[ Touch ](/en/arduino/corep4x/touch)
+
+##### 
+
+[ USB2 HOST ](/en/arduino/corep4x/usb2_host)
+
+##### 
+
+[ USB-C HOST ](/en/arduino/corep4x/usb_c_host)
+
+##### 
+
+[ Wakeup ](/en/arduino/corep4x/wakeup)
+
+##### 
+
+[ M5PM1 & M5IOE1 ](/en/arduino/corep4x/m5pm1_m5ioe1)
 
 #### 
 
@@ -2781,7 +2849,7 @@ EzData 1.0
 
 [ EzData 1.0 Arduino ](/en/arduino/ezdata/ezdata_arduino)
 
-No Results Found Hot Searches Camera  WiFi  RS485  RS232  Relay  LoRaWAN  GPS  NB-IoT  LTE  GSM  Zigbee  Servo  StepMotor  Ethernet  E-Paper 
+結果が見つかりません 人気の検索 Camera  AI Accelerator  Linux  LoRa  Wi-Fi 6  Zigbee  GNSS  NB-IoT  Cat1  RS485  CAN  Ethernet  PoE  Relay  Servo  E-Ink 
 
 Product  Contents 
 

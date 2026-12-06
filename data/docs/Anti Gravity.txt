@@ -1,12 +1,12 @@
 ---
 doc_type: Anti Gravity
-crawled_at: 2026/11/29 13:22:13
+crawled_at: 2026/12/06 13:41:54
 first_url: https://antigravity.google/docs/home
 ---
 
 # Page: https://antigravity.google/docs/home
 
-Redirecting to: /docs/overview [Redirecting from `/docs/home/` to `/docs/overview`](/docs/overview)
+Redirecting to: /docs/overview/ [Redirecting from `/docs/home/` to `/docs/overview/`](/docs/overview/)
 
 ================================================================================
 

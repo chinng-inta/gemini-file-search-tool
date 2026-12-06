@@ -1,6 +1,6 @@
 ---
 doc_type: Arduino liquidcrystalI2C
-crawled_at: 2026/11/29 13:01:46
+crawled_at: 2026/12/06 13:21:59
 first_url: https://docs.arduino.cc/libraries/liquidcrystal-i2c/
 ---
 
